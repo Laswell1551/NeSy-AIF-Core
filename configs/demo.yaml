@@ -1,0 +1,10 @@
+seed: 66403
+steps: 30
+state_dim: 4
+node_count: 5
+relation_count: 3
+action_dim: 8
+power_max: 3.0
+consensus_precision_threshold: 1.5
+synthetic_demo: true
+

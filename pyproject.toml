@@ -1,0 +1,37 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "nesy-aif-core"
+version = "0.1.0"
+description = "Scoped core-mechanism reference implementation for NeSy-AIF"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [
+  {name = "Jiaqi Lin"},
+  {name = "Jiaxin Ge"},
+  {name = "Shi Yan"},
+  {name = "Xin Lin"},
+  {name = "Jiangchun Gu"},
+  {name = "Mugen Peng"}
+]
+dependencies = [
+  "numpy>=1.24",
+  "scipy>=1.10",
+  "torch>=2.0",
+  "PyYAML>=6.0",
+  "matplotlib>=3.7"
+]
+
+[project.optional-dependencies]
+conic = ["cvxpy>=1.4"]
+test = ["pytest>=7.4"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
